@@ -13,7 +13,7 @@ export function HeroSection() {
      {
     icon: Twitter,
     label: 'Twitter',
-    href: 'https://x.com/manishjhatweets',
+    href: 'https://x.com/mjglobalindia',
   },
   {
     icon: Facebook,

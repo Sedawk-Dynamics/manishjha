@@ -54,8 +54,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@ManishJha',
-    creator: '@ManishJha',
+    site: '@mjglobalindia',
+    creator: '@mjglobalindia',
     title: 'Manish Jha - Executive Editor & War Correspondent',
     description: 'Award-winning journalist covering international conflicts and global affairs from 25+ countries.',
     images: ['https://www.manishjha.org/images/photo-1-press.jpg'],
